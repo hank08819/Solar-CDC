@@ -1,0 +1,22 @@
+reduction,clustering,silhouette
+PCA (2-D),K-Means,0.4002
+PCA (2-D),GMM,0.3598
+PCA (2-D),Agglomerative,0.4137
+t-SNE (p=30),K-Means,0.4279
+t-SNE (p=30),GMM,0.4272
+t-SNE (p=30),Agglomerative,0.3879
+t-SNE (p=100),K-Means,0.4376
+t-SNE (p=100),GMM,0.4244
+t-SNE (p=100),Agglomerative,0.4219
+t-SNE (p=200),K-Means,0.4496
+t-SNE (p=200),GMM,0.4398
+t-SNE (p=200),Agglomerative,0.3724
+UMAP (15 nn),K-Means,0.4428
+UMAP (15 nn),GMM,0.4516
+UMAP (15 nn),Agglomerative,0.4202
+UMAP (30 nn),K-Means,0.4446
+UMAP (30 nn),GMM,0.4542
+UMAP (30 nn),Agglomerative,0.4292
+UMAP (50 nn),K-Means,0.4527
+UMAP (50 nn),GMM,0.4427
+UMAP (50 nn),Agglomerative,0.4344
